@@ -27,8 +27,8 @@
 /*Cypress.Commands.add('loginToApplication', () => { 
     cy.visit('/')
     cy.contains('Sign in').click()
-    cy.get('[placeholder="Email"]').type('uzmina.time@gmail.com')
-    cy.get('[placeholder="Password"]').type('!W2gzfJ@pqqwb3K')
+    cy.get('[placeholder="Email"]').type('***@gmail.com')
+    cy.get('[placeholder="Password"]').type('***')
     cy.contains('button', 'Sign in').click()
  })*/
 //Login through API calls

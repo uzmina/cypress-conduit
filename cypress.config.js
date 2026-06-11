@@ -1,8 +1,8 @@
 const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
-  env:{username:'uzmina.time@gmail.com',
-    password:'!W2gzfJ@pqqwb3K',
+  env:{username:'*****.com',
+    password:'****',
     
     apiUrl: 'https://conduit-api.bondaracademy.com/api'
   },
